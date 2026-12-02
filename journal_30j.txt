@@ -1,0 +1,2 @@
+[2026-12-02 09:50] === Simulation démarrée : 10,000 CHF fictifs, 14 actions, 30 jours ===
+[2026-12-02 09:51] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
