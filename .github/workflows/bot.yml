@@ -1,0 +1,45 @@
+name: Trading bot (simulation, argent fictif)
+
+on:
+  schedule:
+    # Toutes les 10 minutes, du lundi au vendredi, de 8h à 22h (heure suisse)
+    - cron: "*/10 7-21 * * 1-5"
+  workflow_dispatch:   # permet aussi de le lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trading-bot
+  cancel-in-progress: false
+
+jobs:
+  tour:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Zurich
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Installer les bibliotheques
+        run: pip install -r requirements.txt
+
+      - name: Faire tourner le bot
+        run: python bot_30j.py
+
+      - name: Sauvegarder le portefeuille et le journal
+        run: |
+          git config user.name "trading-bot"
+          git config user.email "trading-bot@users.noreply.github.com"
+          touch journal_30j.txt
+          git add portefeuille_30j.json journal_30j.txt 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Simulation : mise a jour"
+            git pull --rebase
+            git push
+          fi
