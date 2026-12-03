@@ -11,3 +11,6 @@
 [2026-12-03 00:34] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-03 10:38] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-03 13:00] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-03 15:18] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-03 15:18] ACHAT  UBSG.SW  26.248 à 38.06 (1000 CHF)
+[2026-12-03 15:18] Portefeuille : 9,996.11 CHF (-0.04%)
