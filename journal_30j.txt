@@ -19,3 +19,6 @@
 [2026-12-03 21:51] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-03 23:37] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-04 09:29] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-04 10:46] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-04 10:46] VENTE  UBSG.SW  à 38.07 -> -1.74 CHF
+[2026-12-04 10:46] Portefeuille : 9,997.95 CHF (-0.02%)
