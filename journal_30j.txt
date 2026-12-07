@@ -45,3 +45,4 @@
 [2026-12-07 15:58] VENTE  NVDA     à 129.86 -> -68.46 CHF
 [2026-12-07 15:58] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-07 15:58] Portefeuille : 9,908.98 CHF (-0.91%)
+[2026-12-07 17:08] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
