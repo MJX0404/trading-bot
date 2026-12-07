@@ -41,3 +41,7 @@
 [2026-12-07 12:12] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-07 13:25] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-07 14:54] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-07 15:58] VENTE  SPY      à 724.47 -> -20.82 CHF
+[2026-12-07 15:58] VENTE  NVDA     à 129.86 -> -68.46 CHF
+[2026-12-07 15:58] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-07 15:58] Portefeuille : 9,908.98 CHF (-0.91%)
