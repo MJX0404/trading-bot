@@ -95,3 +95,4 @@
 [2026-12-11 13:05] ACHAT  NOVN.SW  7.607 à 131.32 (1000 CHF)
 [2026-12-11 13:05] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-11 13:05] Portefeuille : 9,903.77 CHF (-0.96%)
+[2026-12-11 14:45] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
