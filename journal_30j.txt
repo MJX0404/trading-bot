@@ -109,3 +109,6 @@
 [2026-12-14 14:20] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-14 16:23] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-14 18:07] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-14 19:30] VENTE  MSFT     à 431.58 -> -16.42 CHF
+[2026-12-14 19:30] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-14 19:30] Portefeuille : 9,882.73 CHF (-1.17%)
