@@ -139,3 +139,6 @@
 [2026-12-16 16:16] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-16 16:16] Portefeuille : 9,858.99 CHF (-1.41%)
 [2026-12-16 16:58] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-16 17:39] VENTE  QQQ      à 629.82 -> -9.37 CHF
+[2026-12-16 17:39] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-16 17:39] Portefeuille : 9,851.89 CHF (-1.48%)
