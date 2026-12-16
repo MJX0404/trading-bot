@@ -138,3 +138,4 @@
 [2026-12-16 16:16] ACHAT  QQQ      1.803 à 634.97 (1000 CHF)
 [2026-12-16 16:16] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-16 16:16] Portefeuille : 9,858.99 CHF (-1.41%)
+[2026-12-16 16:58] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
