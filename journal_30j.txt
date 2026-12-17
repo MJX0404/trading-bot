@@ -151,3 +151,6 @@
 [2026-12-16 22:25] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-16 23:08] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-17 08:53] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-17 09:45] VENTE  NESN.SW  à 85.49 -> -22.02 CHF
+[2026-12-17 09:45] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-17 09:45] Portefeuille : 9,838.65 CHF (-1.61%)
