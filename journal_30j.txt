@@ -154,3 +154,4 @@
 [2026-12-17 09:45] VENTE  NESN.SW  à 85.49 -> -22.02 CHF
 [2026-12-17 09:45] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-17 09:45] Portefeuille : 9,838.65 CHF (-1.61%)
+[2026-12-17 10:31] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
