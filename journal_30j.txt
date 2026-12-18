@@ -194,3 +194,4 @@
 [2026-12-18 22:19] ACHAT  SPY      1.580 à 727.31 (1000 CHF)
 [2026-12-18 22:19] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-18 22:19] Portefeuille : 9,839.48 CHF (-1.61%)
+[2026-12-18 22:56] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
