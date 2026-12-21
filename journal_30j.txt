@@ -204,3 +204,4 @@
 [2026-12-21 13:14] Portefeuille : 9,831.89 CHF (-1.68%)
 [2026-12-21 14:27] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-21 15:24] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-21 16:17] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
