@@ -199,3 +199,6 @@
 [2026-12-21 10:31] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-21 11:29] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-21 12:21] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-21 13:14] ACHAT  NOVN.SW  7.794 à 128.18 (1000 CHF)
+[2026-12-21 13:14] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-21 13:14] Portefeuille : 9,831.89 CHF (-1.68%)
