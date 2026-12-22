@@ -227,3 +227,6 @@
 [2026-12-22 17:58] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-22 18:42] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-22 19:25] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-22 20:27] ACHAT  MSFT     2.525 à 457.43 (1000 CHF)
+[2026-12-22 20:27] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-22 20:27] Portefeuille : 9,853.78 CHF (-1.46%)
