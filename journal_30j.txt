@@ -269,3 +269,4 @@
 [2026-12-24 19:16] VENTE  TSLA     à 393.37 -> -1.79 CHF
 [2026-12-24 19:16] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-24 19:16] Portefeuille : 9,905.25 CHF (-0.95%)
+[2026-12-24 20:10] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
