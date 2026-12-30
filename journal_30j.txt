@@ -351,3 +351,4 @@
 [2026-12-30 20:44] ACHAT  GLD      3.564 à 322.76 (1000 CHF)
 [2026-12-30 20:45] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-30 20:45] Portefeuille : 9,858.45 CHF (-1.42%)
+[2026-12-30 21:28] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
