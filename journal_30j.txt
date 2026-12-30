@@ -343,3 +343,6 @@
 [2026-12-30 15:57] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-30 16:45] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-30 17:30] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-30 18:19] VENTE  GLD      à 322.04 -> -18.44 CHF
+[2026-12-30 18:19] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
+[2026-12-30 18:19] Portefeuille : 9,874.14 CHF (-1.26%)
