@@ -371,3 +371,4 @@
 [2026-12-31 20:39] ACHAT  GOOGL    4.083 à 279.82 (1000 CHF)
 [2026-12-31 20:39] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
 [2026-12-31 20:39] Portefeuille : 9,874.51 CHF (-1.25%)
+[2026-12-31 21:20] ROG.SW: erreur de téléchargement (Aucune donnée pour ROG.SW)
